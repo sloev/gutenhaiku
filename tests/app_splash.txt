@@ -1,4 +1,4 @@
-]2;Guten Haiko
+]2;Guten Haiku
 
 
 
@@ -53,4 +53,7 @@ Advanced usage:  gutenhaiku \
                  -a 'Bram Stoker' \
                  -t 'dracula' \
                  -d '1897-05-26'
+
+setup:           gutenhaiku setup
+                 downloads AI models
 
